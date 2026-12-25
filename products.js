@@ -1435,14 +1435,14 @@ const PRODUCTS = [
   "sold": [],
   "imgs": [
    [
+    "chip-main.webp",
+    1000,
+    1000
+   ],
+   [
     "chip-1.webp",
     449,
     449
-   ],
-   [
-    "chip-2.webp",
-    1000,
-    1000
    ],
    [
     "chip-3.webp",
