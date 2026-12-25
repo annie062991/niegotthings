@@ -48,8 +48,8 @@ header nav a:hover{background:var(--pink)}
 .grid .ph{aspect-ratio:1;border-radius:22px;overflow:hidden;background:var(--sand)}
 .grid img{width:100%;height:100%;object-fit:cover}
 .grid a:hover h3,.won a:hover{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:3px;text-underline-offset:5px}
-.grid h3{text-wrap:wrap;font-size:19px;margin:12px 0 2px}
-.grid p{color:var(--soft);font-size:14px;line-height:1.5}
+.grid h3{text-wrap:wrap;font-size:21px;color:#45342f;margin:14px 0 4px}
+.grid p{color:#85706a;font-size:13.5px;line-height:1.5;letter-spacing:.02em}
 .price{font-family:Huninn,"Noto Sans TC",sans-serif;color:var(--red);font-size:20px;display:block;margin-top:4px}
 #none{padding:40px 0;color:var(--soft)}
 .pair{background:var(--pink)}
@@ -136,7 +136,7 @@ dialog::backdrop{background:#eac8bee0}
 .cap{position:absolute;left:50%;bottom:4px;width:58px;height:58px;margin-left:-29px;border-radius:50%;overflow:hidden;border:3px solid #fff}
 .cap img{width:100%;height:100%;object-fit:cover}
 .won{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;align-items:center;background:#fff;border-radius:26px;padding:16px;margin:22px 0}
-.won img{aspect-ratio:1;object-fit:cover;border-radius:16px;width:100%}.won h3{font-size:24px;margin:2px 0 4px}.won .price{margin-bottom:10px}.won small{font-size:14px;color:var(--soft)}
+.won img{aspect-ratio:1;object-fit:cover;border-radius:16px;width:100%}.won h3{font-size:24px;margin:2px 0 4px;color:#45342f}.won p{color:#85706a;font-size:14px}.won .price{margin-bottom:10px}.won small{font-size:14px;color:var(--soft)}
 .stage{position:relative;aspect-ratio:1;border-radius:28px;overflow:hidden;background:linear-gradient(var(--apri) 78%,var(--line) 78% 81%,var(--pink) 81%);display:grid;place-items:center;container-type:inline-size}
 .stage>div{position:absolute;inset:auto 0 21%;display:grid;place-items:end center;line-height:.74}
 #big1{font:400 82cqw/.74 "Archivo Black","Arial Black",sans-serif;grid-area:1/1;padding-bottom:0}
@@ -172,10 +172,24 @@ dialog[open]{animation:pop2 .35s cubic-bezier(.3,1.5,.5,1)}@keyframes pop2{from{
 @media(max-width:760px){
 header .w{flex-wrap:wrap;padding-block:8px;justify-content:center}header .logo{margin:0}header .btn{display:none}header nav{flex-basis:100%;justify-content:center}header nav a{padding:10px}
 html{scroll-padding-top:120px}
-.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.grid h3{font-size:17px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.grid h3{font-size:18px}.grid p{font-size:13px}
 #q{flex:1 1 100%}.duo{padding-block:0 40px}.pair .t{padding-bottom:8px}
 .pair .w,.made .w,.faq .w,.gacha .w,.d{grid-template-columns:minmax(0,1fr)}.pair .t{padding-bottom:8px}
 .d{padding:16px}.won{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:14px}.ch b{font-size:22px}.ch>span:last-child{padding-inline:14px}.four{gap:20px 12px}.say{font-size:15px;padding:6px 12px}.made ol{gap:16px}}
+/* doodles */
+.hl{position:relative;display:inline-block;z-index:0}.hl::after{content:"";position:absolute;left:-4%;right:-4%;bottom:-.12em;height:.42em;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 15 C30 5 52 21 80 12 S128 4 152 13 S186 19 197 9' fill='none' stroke='%23e2a99b' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.doo{position:absolute;inset:0;pointer-events:none}.doo svg{position:absolute;overflow:visible;fill:none;stroke:var(--line);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;animation:wob 3.2s ease-in-out infinite alternate}
+.doo .d1{width:clamp(26px,3.4vw,42px);left:13%;top:2%;rotate:-14deg;stroke:#d79a8c}
+.doo .d2{width:clamp(24px,3vw,38px);right:13%;top:8%;rotate:12deg;fill:#f1d3ca;animation-delay:-1s}
+.doo .d3{width:clamp(18px,2.2vw,28px);left:20%;top:38%;animation-delay:-2s}
+.doo .d4{width:clamp(28px,3.2vw,40px);right:17%;top:42%;stroke:#d79a8c;animation-delay:-.5s}
+.doo .d5{width:clamp(44px,5vw,64px);left:9%;bottom:16%;rotate:-8deg;animation-delay:-1.6s}
+.doo .d6{width:clamp(18px,2vw,26px);right:10%;bottom:22%;animation-delay:-2.4s}
+@keyframes wob{to{transform:rotate(7deg) translateY(-3px)}}
+.poke .arw{display:inline-block;vertical-align:-14px;width:24px;height:28px;margin-left:6px;fill:none;stroke:#c98a7c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+main h2::after{content:"";display:block;width:2.4em;height:.32em;margin-top:.18em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8 C14 2 22 13 34 7 S56 2 68 8 S88 12 97 5' fill='none' stroke='%23dab0a5' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") left center/100% 100% no-repeat}
+.grid .ph{transition:rotate .25s cubic-bezier(.3,1.8,.5,1),box-shadow .25s}.grid a:hover .ph{rotate:-1.6deg;box-shadow:4px 5px 0 var(--pink)}.grid a:nth-child(even):hover .ph{rotate:1.6deg;box-shadow:-4px 5px 0 var(--pink)}
+@media(max-width:760px){.doo .d3,.doo .d4{display:none}.doo .d1{left:3%;top:0}.doo .d2{right:3%;top:2%}.doo .d5{left:2%;bottom:30%}.doo .d6{right:4%;bottom:34%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <header><div class="w">
@@ -184,9 +198,10 @@ html{scroll-padding-top:120px}
 <a class="btn" data-shopee href="#shop">蝦皮賣場</a></div></header>
 <main id="top">
 <section class="hero"><svg class="wv a" viewBox="0 0 42 34" aria-hidden="true"><path d="M0,0 H34 C30,8 22,10 16,13 C9,16 7,24 0,27 Z" fill="#eac8be"/><path d="M39,3 C35,11 27,14 20,17 M14,24 C12,27 9,30 5,32"/></svg><svg class="wv b" viewBox="58 0 38 34" aria-hidden="true"><path d="M96,0 V22 C90,20 86,14 80,10 C75,7 70,4 68,0 Z" fill="#ead9ca"/><path d="M63,3 C66,9 72,12 77,15 M83,21 C86,24 89,26 93,27"/></svg><svg class="wv c" viewBox="0 62 38 34" aria-hidden="true"><path d="M0,96 V70 C6,72 10,78 17,81 C24,84 28,90 30,96 Z" fill="#ead9ca"/><path d="M4,65 C10,68 14,73 20,76 M27,81 C30,84 33,88 34,92"/></svg><svg class="wv e" viewBox="54 62 42 34" aria-hidden="true"><path d="M96,96 H62 C66,89 73,87 80,84 C87,81 89,74 96,69 Z" fill="#eac8be"/><path d="M57,93 C61,86 68,83 75,80 M81,74 C84,70 88,67 92,65"/></svg><div class="w">
-<h1>把有點意思的想法，<br>變成有點可愛的東西</h1>
-<p>妮有點東西是 3D 列印的生活小物：會坐在桌邊的公仔、針織紋理的小夥伴、桌面收納，還有用你的名字做的客製擺設。</p>
-<div class="cta"><a class="btn" href="#shop">逛全部商品</a><a class="btn alt" href="#gacha">轉一顆試手氣</a></div><p class="poke" id="poke">戳戳看下面四位，他們會理你</p></div>
+<div class="doo" aria-hidden="true"><svg class="d1" viewBox="0 0 40 40"><path d="M20 4 L24 15 L36 16 L27 23 L30 35 L20 28 L10 35 L13 23 L4 16 L16 15 Z"/></svg><svg class="d2" viewBox="0 0 40 36"><path d="M20 33 C6 23 2 15 6 9 C10 3 18 5 20 11 C22 5 30 3 34 9 C38 15 34 23 20 33 Z"/></svg><svg class="d3" viewBox="0 0 40 40"><path d="M20 3 V14 M20 26 V37 M3 20 H14 M26 20 H37 M9 9 L14 14 M26 26 L31 31 M31 9 L26 14 M14 26 L9 31"/></svg><svg class="d4" viewBox="0 0 44 44"><path d="M22 22 C22 19 26 19 26 22 C26 27 18 27 18 22 C18 15 30 15 30 22 C30 31 14 31 14 22 C14 11 34 11 34 22 C34 35 10 35 10 22"/></svg><svg class="d5" viewBox="0 0 60 20"><path d="M2 12 C8 4 14 4 18 10 C22 16 28 16 32 10 C36 4 42 4 46 10 C50 16 56 14 58 8"/></svg><svg class="d6" viewBox="0 0 30 30"><circle cx="15" cy="15" r="4"/><path d="M15 2 V7 M15 23 V28 M2 15 H7 M23 15 H28"/></svg></div>
+<h1>怪點子丟進來，<br><span class="hl">可愛小東西</span>跑出來！</h1>
+<p>妮把腦袋裡冒出來的怪點子，一層一層印成生活小物：會晃腳的公仔、針織紋的小夥伴、幫你顧桌面的收納小幫手，還有印上你名字的專屬擺設。</p>
+<div class="cta"><a class="btn" href="#shop">逛全部商品</a><a class="btn alt" href="#gacha">轉一顆試手氣</a></div><p class="poke" id="poke">戳戳看下面四位，他們會理你<svg class="arw" viewBox="0 0 40 48" aria-hidden="true"><path d="M8 4 C30 6 34 22 22 40 M14 34 L22 41 L27 31"/></svg></p></div>
 <div class="sit" id="sit" role="group" aria-label="黃色的恭、喜、發、財四個小人坐在邊緣晃腳"></div>
 </section>
 <section class="shop" id="shop"><div class="w">
