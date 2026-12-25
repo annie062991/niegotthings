@@ -348,40 +348,43 @@ const name3d=()=>{if(kind)return knit();const v=$('who').value.replace(/[^A-Za-z
 let kind=0,yarn=15,hole=0;
 const OV=(x,y,a,b)=>`M${x+a} ${y}A${a} ${b} 0 1 0 ${x-a} ${y}A${a} ${b} 0 1 0 ${x+a} ${y}`,BO=OV(22,51,22,23);
 const GL={A:'M0 74L27 0L54 74|M11 50H43',B:'M0 0V74|M0 0H24A17.5 17.5 0 0 1 24 35H0|M24 35A19.5 19.5 0 0 1 24 74H0',C:'M56 16C46 -4 0 -10 0 37C0 84 46 78 56 58',D:'M0 74V0H16C62 0 62 74 16 74H0',E:'M46 0H0V74H46|M0 37H38',F:'M46 0H0V74|M0 37H36',G:'M56 14C46 -4 0 -8 0 37C0 84 56 84 56 42H34',H:'M0 0V74|M50 0V74|M0 37H50',I:'M0 0V74',J:'M36 0V50C36 82 0 82 0 56',K:'M0 0V74|M46 0L2 42|M16 32L48 74',L:'M0 0V74H42',M:'M0 74V0L32 44L64 0V74',N:'M0 74V0L50 74V0',O:OV(31,37,31,37),P:'M0 74V0H24A20.5 20.5 0 0 1 24 41H0',Q:OV(31,37,31,37)+'|M40 50L62 76',R:'M0 74V0H24A20.5 20.5 0 0 1 24 41H0|M22 41L46 74',S:'M46 12C36 -6 0 -4 0 18C0 42 48 32 48 56C48 80 8 80 0 62',T:'M0 0H56|M28 0V74',U:'M0 0V46C0 84 50 84 50 46V0',V:'M0 0L28 74L56 0',W:'M0 0L18 74L38 14L58 74L76 0',X:'M0 0L50 74|M50 0L0 74',Y:'M0 0L26 38L52 0|M26 38V74',Z:'M0 0H48L0 74H48',
-a:BO+'|M44 28V74',b:'M0 0V74|'+BO,c:'M42 36C32 22 0 24 0 51C0 78 32 80 42 66',d:BO+'|M44 0V74',e:'M1 55H48C48 15 0 15 0 51C0 84 36 82 46 72',f:'M34 3C22 -6 14 2 14 16V74|M0 30H32',g:BO+'|M44 28V82C44 108 8 108 2 95',h:'M0 0V74|M0 50C0 22 42 20 42 50V74',i:'M0 28V74|M0 -1V1',j:'M18 28V84C18 104 4 104 0 98|M18 -1V1',k:'M0 0V74|M38 28L2 56|M14 48L40 74',l:'M0 0V74',m:'M0 28V74|M0 48C0 22 36 22 36 48V74|M36 48C36 22 72 22 72 48V74',n:'M0 28V74|M0 50C0 22 42 20 42 50V74',o:OV(23,51,23,23),p:'M0 28V100|'+BO,q:BO+'|M44 28V100',r:'M0 28V74|M0 48C2 32 14 26 28 30',s:'M40 33C30 21 0 21 0 36C0 53 42 47 42 63C42 80 8 80 0 69',t:'M14 6V58C14 74 24 76 34 72|M0 28H32',u:'M0 28V52C0 80 42 80 42 52V28|M42 28V74',v:'M0 28L21 74L42 28',w:'M0 28L16 74L33 36L50 74L66 28',x:'M0 28L40 74|M40 28L0 74',y:'M0 28L21 72|M42 28L18 84C12 100 4 100 0 98',z:'M0 28H38L0 74H38',
+a:BO+'|M44 28V74',b:'M0 0V74|'+BO,c:'M42 36C32 22 0 24 0 51C0 78 32 80 42 66',d:BO+'|M44 0V74',e:'M1 55H50C50 15 0 15 0 51C0 86 38 84 48 76',f:'M34 3C22 -6 14 2 14 16V74|M0 30H32',g:BO+'|M44 28V82C44 108 8 108 2 95',h:'M0 0V74|M0 50C0 22 42 20 42 50V74',i:'M0 28V74|M0 -1V1',j:'M18 28V84C18 104 4 104 0 98|M18 -1V1',k:'M0 0V74|M38 28L2 56|M14 48L40 74',l:'M0 0V74',m:'M0 28V74|M0 48C0 22 36 22 36 48V74|M36 48C36 22 72 22 72 48V74',n:'M0 28V74|M0 50C0 22 42 20 42 50V74',o:OV(23,51,23,23),p:'M0 28V100|'+BO,q:BO+'|M44 28V100',r:'M0 28V74|M0 48C2 32 14 26 28 30',s:'M40 33C30 21 0 21 0 36C0 53 42 47 42 63C42 80 8 80 0 69',t:'M14 6V58C14 74 24 76 34 72|M0 28H32',u:'M0 28V52C0 80 42 80 42 52V28|M42 28V74',v:'M0 28L21 74L42 28',w:'M0 28L16 74L33 36L50 74L66 28',x:'M0 28L40 74|M40 28L0 74',y:'M0 28L21 72|M42 28L18 84C12 100 4 100 0 98',z:'M0 28H38L0 74H38',
 0:OV(26,37,26,37),1:'M0 14L18 0V74',2:'M2 16C6 -6 46 -6 46 20C46 38 16 56 0 74H46',3:'M2 8C16 -8 44 0 44 18C44 32 28 36 18 36C32 36 48 40 48 56C48 80 10 80 0 64',4:'M36 74V0L0 50H50',5:'M44 0H6L2 34C20 22 48 30 48 52C48 80 10 80 0 64',6:'M40 2C16 2 0 26 0 50|'+OV(24,51,24,23),7:'M0 0H46L16 74',8:OV(24,17,19,17)+'|'+OV(24,54,24,20),9:OV(24,23,24,23)+'|M48 23C48 50 32 72 8 72'};
 const memo={},glyph=c=>memo[c]||(memo[c]=GL[c].split('|').map(d=>{const e=document.createElementNS('http://www.w3.org/2000/svg','path');e.setAttribute('d',d);const L=e.getTotalLength(),n=Math.max(1,Math.round(L/2.2)),pts=[];
  for(let i=0;i<=n;i++){const p=e.getPointAtLength(L*i/n);pts.push([p.x,p.y])}return{d,pts,L,loop:L>20&&Math.hypot(pts[0][0]-pts[n][0],pts[0][1]-pts[n][1])<1}}));
 const tone=(hex,k)=>{const t=k>0?255:0,a=Math.abs(k);return'rgb('+[1,3,5].map(i=>Math.round(parseInt(hex.substr(i,2),16)*(1-a)+t*a)).join()+')'};
-const knit=()=>{const w=($('who').value.trim().split(/\s+/)[0]||'').replace(/[^A-Za-z0-9]/g,'')||'Nie',[cn,col]=PLA[yarn],R=11.4,S=$('stage').clientWidth;if(!S)return;
- let x=0;const all=[];for(const c of w){const g=glyph(c),xs=g.flatMap(q=>q.pts.map(p=>p[0])),lo=Math.min(...xs);all.push({g,x:x-lo});x+=Math.max(...xs)-lo+R*2-1}
+const knit=()=>{const w=($('who').value.trim().split(/\s+/)[0]||'').replace(/[^A-Za-z0-9]/g,'')||'Nie',[cn,col]=PLA[yarn],R=13.6,S=$('stage').clientWidth;if(!S)return;
+ let x=0;const all=[];for(const c of w){const g=glyph(c),xs=g.flatMap(q=>q.pts.map(p=>p[0])),lo=Math.min(...xs);all.push({g,x:x-lo});x+=Math.max(...xs)-lo+R*2-2.5}
  const P=all.flatMap(o=>o.g.flatMap(q=>q.pts.map(p=>[p[0]+o.x,p[1]]))),mx=x/2-R,best=f=>P.reduce((a,b)=>f(b)<f(a)?b:a);
- const at=hole===1?best(p=>p[1]+Math.abs(p[0]-mx)*.45):hole?best(p=>-p[0]+Math.abs(p[1]-42)*.4):best(p=>p[0]+Math.abs(p[1]-42)*.4),dir=hole===1?[0,-1]:[hole?1:-1,0],rc=[at[0]+dir[0]*25,at[1]+dir[1]*25],kc=[rc[0]+dir[0]*32,rc[1]+dir[1]*32];
- const X=[...P.map(p=>p[0]),kc[0]-24,kc[0]+24],Y=[...P.map(p=>p[1]),kc[1]-24,kc[1]+24],x0=Math.min(...X)-R,x1=Math.max(...X)+R,y0=Math.min(...Y)-R,y1=Math.max(...Y)+R;
+ const at=hole===1?best(p=>p[1]+Math.abs(p[0]-mx)*.45):hole?best(p=>-p[0]+Math.abs(p[1]-14)*.7):best(p=>p[0]+Math.abs(p[1]-14)*.7),dir=hole===1?[0,-1]:[hole?.95:-.95,-.31],rc=[at[0]+dir[0]*(R+11),at[1]+dir[1]*(R+11)],kc=[rc[0]+dir[0]*38,rc[1]+dir[1]*38];
+ const X=[...P.map(p=>p[0]),kc[0]-28,kc[0]+28],Y=[...P.map(p=>p[1]),kc[1]-28,kc[1]+28],x0=Math.min(...X)-R,x1=Math.max(...X)+R,y0=Math.min(...Y)-R,y1=Math.max(...Y)+R;
  const cv=$('knit'),g=cv.getContext('2d'),dp=Math.min(devicePixelRatio||1,2);cv.width=cv.height=S*dp;
- const k=S*dp*Math.min(.84/(x1-x0),.62/(y1-y0),1/190);g.translate(S*dp/2,S*dp/2);g.rotate(-.07);g.scale(k,k);g.translate(-(x0+x1)/2,-(y0+y1)/2);g.lineCap=g.lineJoin='round';
+ const k=S*dp*Math.min(.84/(x1-x0),.62/(y1-y0),1/190);g.translate(S*dp/2,S*dp/2);g.rotate(-.03);g.scale(k,k);g.translate(-(x0+x1)/2,-(y0+y1)/2);g.lineCap=g.lineJoin='round';
  const tubes=(c,lw,dx,dy)=>{g.strokeStyle=c;g.lineWidth=lw;for(const o of all){g.save();g.translate(o.x+dx,dy);for(const q of o.g)g.stroke(new Path2D(q.d));g.restore()}};
  const circ=(c,r,lw,p,dx=0,dy=0,a=0,b=7)=>{g.strokeStyle=c;g.lineWidth=lw;g.lineCap='butt';g.beginPath();g.arc(p[0]+dx,p[1]+dy,r,a,Math.min(b,a+Math.PI*2));g.stroke();g.lineCap='round'};
- g.save();g.filter=`blur(${4*k}px)`;tubes('rgba(98,79,74,.3)',R*2,5,13);circ('rgba(98,79,74,.3)',16,12,rc,4,9);circ('rgba(98,79,74,.25)',32,5,kc,4,9);g.restore();
- const metal=(a,b)=>{circ('#77736f',32,6.5,kc,0,0,a,b);circ('#c9c5c0',32,4,kc,-.5,-.7,a,b);circ('#f7f5f2',32,1.3,kc,-1,-1.3,a,b)};metal(0,7);
- for(let i=6;i>0;i--)circ(tone(col,-.38),16,12,rc,0,i);circ(col,16,12,rc);circ(tone(col,.25),20.5,1.6,rc,-.4,-.6);
- for(let i=7;i>0;i--)tubes(tone(col,-.4),R*2,0,i);
- const a0=Math.atan2(-dir[1],-dir[0]);metal(a0,a0+1.1);
+ g.save();g.filter=`blur(${4*k}px)`;tubes('rgba(98,79,74,.3)',R*2,5,13);circ('rgba(98,79,74,.3)',16,12,rc,4,9);circ('rgba(98,79,74,.25)',38,6,kc,4,9);g.restore();
+ const metal=(a,b)=>{circ('#6f6b67',38,7,kc,0,0,a,b);circ('#bdb9b4',38,5.4,kc,-.3,-.5,a,b);circ('#f8f6f3',39.6,1.2,kc,-.6,-.9,a,b);circ('#7d7874',37.7,.8,kc,0,0,a,b);circ('#eeebe7',36.4,1,kc,-.4,-.6,a,b)};metal(0,7);
+ const a0=Math.atan2(-dir[1],-dir[0]);
  // 每個像素找最近的中心線：D 距離、A 沿線位置、V 橫向位置
  const m=g.getTransform(),N=cv.width,D=new Float32Array(N*N).fill(1e9),A=new Float32Array(N*N),V=new Float32Array(N*N),rp=R*k;
- for(const o of all)for(const q of o.g){const row=q.L<8?7.6:q.L/Math.round(q.L/7.6),sc=1/(k*row),T=q.pts.map(([a,b])=>[m.a*(a+o.x)+m.c*b+m.e,m.b*(a+o.x)+m.d*b+m.f]);let run=0;
+ for(const o of all)for(const q of o.g){const row=q.L<8?6.9:q.L/Math.round(q.L/6.9),sc=1/(k*row),T=q.pts.map(([a,b])=>[m.a*(a+o.x)+m.c*b+m.e,m.b*(a+o.x)+m.d*b+m.f]);let run=0;
   for(let i=1;i<T.length;i++){const [ax,ay]=T[i-1],[bx,by]=T[i],l=Math.hypot(bx-ax,by-ay)||1e-6,ux=(bx-ax)/l,uy=(by-ay)/l,lo=!q.loop&&i===1,hi=!q.loop&&i===T.length-1,
    X0=Math.max(0,Math.floor(Math.min(ax,bx)-rp-1)),X1=Math.min(N-1,Math.ceil(Math.max(ax,bx)+rp+1)),Y0=Math.max(0,Math.floor(Math.min(ay,by)-rp-1)),Y1=Math.min(N-1,Math.ceil(Math.max(ay,by)+rp+1));
    for(let y=Y0;y<=Y1;y++)for(let x=X0;x<=X1;x++){const dx=x-ax,dy=y-ay,t=dx*ux+dy*uy,v=dy*ux-dx*uy,c=t<0?0:t>l?l:t,d=Math.hypot(t-c,v),j=y*N+x;
     if(d<D[j]){D[j]=d;A[j]=(run+((lo&&t<0)||(hi&&t>l)?t:c))*sc;V[j]=(lo&&t<0)||(hi&&t>l)?v:v<0?-d:d}}run+=l}}
- // 高度＝圓管＋針目（橫向三排 V，每排兩股）
- const H=new Float32Array(N*N);for(let j=0;j<H.length;j++){const d=D[j]/rp;if(d>1.1)continue;const e=Math.min(1,d),th=Math.asin(Math.max(-1,Math.min(1,V[j]/rp)))/Math.PI*3,c=Math.abs(th-Math.round(th))*2,f=A[j]-c*.62,p=f-Math.floor(f);
-  H[j]=rp*(Math.sqrt(1-e*e*.96)+.15*Math.pow(Math.sin(Math.PI*p)*Math.sin(Math.PI*Math.min(.97,Math.max(.03,c*.94+.03))),.55)*(1-e*e*.45))}
+ // 高度＝略方的圓管＋細針目（橫向四排 V）；吊環是光滑的甜甜圈；M＝離邊緣多遠
+ const H=new Float32Array(N*N),M=new Float32Array(N*N).fill(-9),O=new Float32Array(N*N).fill(1),rx=m.a*rc[0]+m.c*rc[1]+m.e,ry=m.b*rc[0]+m.d*rc[1]+m.f,rw=6.4*k,rr=15.5*k;
+ for(let j=0;j<H.length;j++){const d=D[j]/rp;if(d<1.1){const e=Math.min(1,d),th=Math.asin(Math.max(-1,Math.min(1,V[j]/rp)))/Math.PI*4,c=Math.abs(th-Math.round(th))*2,f=A[j]-c*.55,p=f-Math.floor(f),u=(p-.5)*2,w=(c-.5)*2,b=Math.sqrt(Math.max(0,1-Math.pow(Math.abs(u),2.4)*.98))*Math.sqrt(Math.max(0,1-Math.pow(Math.abs(w),2.6)*.9));
+   M[j]=rp-D[j];O[j]=b;H[j]=rp*(Math.sqrt(1-Math.pow(e,2.15)*.97)+.12*b*(1-e*e*.3))}
+  const dr=Math.abs(Math.hypot(j%N-rx,Math.floor(j/N)-ry)-rr);if(dr<rw+1){const h=rw*Math.sqrt(Math.max(0,1-dr*dr/rw/rw*.97));if(rw-dr>M[j]&&h>H[j]){H[j]=h;M[j]=rw-dr;O[j]=1}}}
  const im=new ImageData(N,N),B=[1,3,5].map(i=>parseInt(col.substr(i,2),16)),lum=(B[0]*.3+B[1]*.59+B[2]*.11)/255;
- for(let y=1;y<N-1;y++)for(let x=1;x<N-1;x++){const j=y*N+x,a=rp-D[j]+.5;if(a<=0)continue;let gx=(H[j-1]-H[j+1])/2,gy=(H[j-N]-H[j+N])/2;const s=Math.hypot(gx,gy);if(s>2.2){gx*=2.2/s;gy*=2.2/s}
-  const q=1/Math.hypot(gx,gy,1),li=Math.max(0,(gx*-.42+gy*-.62+.66)*q),sh=.5+.62*li,sp=Math.pow(li,7)*(.1+.16*(1-lum));
+ for(let y=1;y<N-1;y++)for(let x=1;x<N-1;x++){const j=y*N+x,a=M[j]+.5;if(a<=0)continue;let gx=(H[j-1]-H[j+1])/2,gy=(H[j-N]-H[j+N])/2;const s=Math.hypot(gx,gy);if(s>1.9){gx*=1.9/s;gy*=1.9/s}
+  const q=1/Math.hypot(gx,gy,1),li=Math.max(0,(gx*-.38+gy*-.55+.74)*q),sh=(.58+.56*li)*(.76+.24*Math.min(1,O[j]*1.25)),sp=Math.pow(li,6)*(.05+.13*(1-lum));
   for(let i=0;i<3;i++)im.data[j*4+i]=Math.min(255,B[i]*sh+255*sp);im.data[j*4+3]=Math.min(1,a)*255}
- const oc=document.createElement('canvas');oc.width=oc.height=N;oc.getContext('2d').putImageData(im,0,0);g.setTransform(1,0,0,1,0,0);g.drawImage(oc,0,0);
+ const oc=document.createElement('canvas');oc.width=oc.height=N;const oq=oc.getContext('2d');oq.putImageData(im,0,0);
+ // 側面：同一張織紋往下疊，越下面越暗
+ const side=v=>{const c=document.createElement('canvas');c.width=c.height=N;const q=c.getContext('2d');q.drawImage(oc,0,0);q.globalCompositeOperation='source-atop';q.fillStyle=tone(col,-.55);q.globalAlpha=v;q.fillRect(0,0,N,N);return c},sd=[side(.3),side(.42),side(.56)],dep=Math.round(8.5*k);
+ g.save();g.setTransform(1,0,0,1,0,0);for(let i=dep;i>0;i--)g.drawImage(sd[Math.round(1-Math.cos(i/dep*Math.PI*6))],0,i);g.drawImage(oc,0,0);g.restore();metal(a0-.25,a0+.95);
  $('stage').setAttribute('aria-label',`針織鑰匙圈預覽：${cn} ${w}`);
  $('msg').textContent=`妮你好，我想詢問客製針織鑰匙圈。姓名：${w}，顏色：${cn}，吊環：${['左邊','上面','右邊'][hole]}`;
  [...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===yarn))};
