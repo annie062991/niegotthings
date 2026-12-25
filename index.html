@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Huninn&family=Pacifico&family=Noto+Sans+TC:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Huninn&family=Pacifico&family=Noto+Sans+TC:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f8f1e7;--ink:#624f4a;--soft:#6f5a54;--pink:#eac8be;--apri:#ead9ca;--line:#dab0a5;--sand:#f3e7db;--card:#fff;--hair:#e3cfc2;--red:#a8443c}
 *{box-sizing:border-box;min-width:0}
@@ -138,10 +138,7 @@ dialog::backdrop{background:#eac8bee0}
 .won{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;align-items:center;background:#fff;border-radius:26px;padding:16px;margin:22px 0}
 .won img{aspect-ratio:1;object-fit:cover;border-radius:16px;width:100%}.won h3{font-size:24px;margin:2px 0 4px;color:#45342f}.won p{color:#85706a;font-size:14px}.won .price{margin-bottom:10px}.won small{font-size:14px;color:var(--soft)}
 .stage{position:relative;aspect-ratio:1;border-radius:28px;overflow:hidden;background:linear-gradient(var(--apri) 78%,var(--line) 78% 81%,var(--pink) 81%);display:grid;place-items:center;container-type:inline-size}
-.stage>div{position:absolute;inset:auto 0 21%;display:grid;place-items:end center;line-height:.74}
-#big1{font:400 82cqw/.74 "Archivo Black","Arial Black",sans-serif;grid-area:1/1;padding-bottom:0}
-#nm{grid-area:1/1;font:400 26cqw/1 Pacifico,cursive;white-space:nowrap;position:relative;bottom:3cqw;padding:0 .12em}
-.stage.key{background:var(--apri)}.stage.key>div,.stage:not(.key)>canvas,[hidden]{display:none!important}.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage.key{background:var(--apri)}[hidden]{display:none!important}.stage canvas{position:absolute;inset:0;width:100%;height:100%}
 #kind{margin-bottom:20px}#kind button{font-family:Huninn,"Noto Sans TC",sans-serif;font-size:18px;min-height:48px}
 .mk label,.mk .lab{display:block;font-size:15px;color:var(--soft);margin:18px 0 6px}
 #who{width:100%;max-width:340px;min-height:52px;font-size:20px;border-radius:16px;border:1.5px solid var(--hair);background:var(--card);padding:6px 18px}
@@ -245,10 +242,11 @@ main h2::after{content:"";display:block;width:2.4em;height:.32em;margin-top:.18e
 <section class="reels" id="reels"><div class="w"><div class="head"><div><h2>動起來更可愛</h2><p>點影片可以開聲音</p></div><div class="arr"><button id="prev" aria-label="往前">←</button><button id="next" aria-label="往後">→</button></div></div>
 <div class="track" id="track" tabindex="0" aria-label="商品影片"></div></div></section>
 <section class="made" id="made"><div class="w">
-<div class="stage" id="stage" role="img" aria-label="姓名擺設預覽"><div><span id="big1"></span><span id="nm"></span></div><canvas id="knit"></canvas></div>
-<div class="mk"><div class="seg" id="kind" role="group" aria-label="要做哪一種"><button data-k="0" aria-pressed="true">姓名擺設</button><button data-k="1" aria-pressed="false">針織鑰匙圈</button></div><h2>打上名字，先看看樣子</h2><p id="about" style="margin-top:12px">客製化英文姓名擺設，$250。大大的字首前面，放上你的名字。</p>
+<div class="stage" id="stage" role="img" aria-label="姓名擺設預覽"><canvas id="knit"></canvas></div>
+<div class="mk"><div class="seg" id="kind" role="group" aria-label="要做哪一種"><button data-k="0" aria-pressed="true">姓名擺設</button><button data-k="1" aria-pressed="false">針織鑰匙圈</button></div><h2>打上名字，先看看樣子</h2><p id="about" style="margin-top:12px">客製化英文姓名擺設，$250。大大的字首前面，橫著放上你的名字。想做空心字首，價格請用 LINE 問妮。</p>
 <label for="who">英文姓名</label><input id="who" maxlength="12" autocomplete="off" spellcheck="false" value="Noah">
 <div id="holes" hidden><div class="lab">吊環位置</div><div class="seg" id="hole3" role="group" aria-label="吊環位置"><button data-h="0" aria-pressed="true">左邊</button><button data-h="1" aria-pressed="false">上面</button><button data-h="2" aria-pressed="false">右邊</button></div></div>
+<div id="fills"><div class="lab">字首樣式</div><div class="seg" id="fill2" role="group" aria-label="字首樣式"><button data-f="0" aria-pressed="true">實心</button><button data-f="1" aria-pressed="false">空心</button></div></div>
 <div class="lab">顏色</div><div class="seg" id="seg" role="group" aria-label="要換哪一個的顏色"><button data-s="0" aria-pressed="true">字首</button><button data-s="1" aria-pressed="false">名字</button></div><div class="sw" id="sw" role="group" aria-label="17 色線材"></div>
 <p id="msg"></p>
 <div class="cta l"><a class="btn" id="send" data-line href="#find">複製內容，去 LINE 傳給妮</a><a class="btn alt" id="real" href="#name">看實品照片</a></div>
@@ -336,14 +334,37 @@ $('spin').onclick=$('mach').onclick=spin;
 // 姓名擺設預覽
 const PLA=[['紅色','#c8232c'],['藍色','#274a8f'],['黃色','#f6c51c'],['白色','#fbf8f2'],['黑色','#2f2c2c'],['粉紅色','#f3a9bd'],['珊瑚橘','#f2644b'],['南瓜橘','#f07f1f'],['膚色','#efc7a2'],['卡其色','#c3ab82'],['棕色','#7a4a2b'],['深綠色','#1f5a3c'],['軍綠色','#66704a'],['亮綠色','#5dbb3a'],['薄荷綠','#a5dcc4'],['天藍色','#7cc4ea'],['灰色','#9a9c9e']];
 const pick=[1,3];let side=0;
-const solid=(c,n,u)=>Array.from({length:n},(_,i)=>`${-(i+1)*u}cqw ${(i+1)*u*.35}cqw 0 color-mix(in srgb,${c} 72%,#000)`).join(',');
 $('sw').innerHTML=PLA.map(([n,c],i)=>`<button data-i="${i}" style="--c:${c}" title="${n}" aria-label="${n}"></button>`).join('');
-const name3d=()=>{if(kind)return knit();const v=$('who').value.replace(/[^A-Za-z' .-]/g,'').trim()||'Nie',[a,b]=pick.map(i=>PLA[i]);
- $('big1').textContent=v[0].toUpperCase();$('nm').textContent=v;$('big1').style.cssText=`color:${a[1]};text-shadow:${solid(a[1],8,.45)}`;
- $('nm').style.cssText=`color:${b[1]};text-shadow:${solid(b[1],5,.3)};font-size:26cqw`;const st=$('stage').clientWidth*.9,w=$('nm').offsetWidth;if(w>st)$('nm').style.fontSize=26*st/w+'cqw';
- $('stage').setAttribute('aria-label',`姓名擺設預覽：${a[0]}字首 ${v[0].toUpperCase()}，${b[0]}名字 ${v}`);
- $('msg').textContent=`妮你好，我想詢問客製姓名擺設。姓名：${v}，字首：${a[0]}，名字：${b[0]}`;
- [...$('sw').children].forEach((x,i)=>x.setAttribute('aria-pressed',i===pick[side]))};
+let hollow=0;
+const layer=(N,f)=>{const c=document.createElement('canvas');c.width=c.height=N;const q=c.getContext('2d');q.lineJoin=q.lineCap='round';f(q);return c};
+// 姓名擺設：字首和名字各畫一張正面，再往後疊出厚度。座標是 600×600，桌面在 y=486
+const name3d=()=>{if(kind)return knit();const v=$('who').value.replace(/[^A-Za-z' .-]/g,'').replace(/^[^A-Za-z]+/,'').trim()||'Nie',[a,b]=pick.map(i=>PLA[i]),L=v[0].toUpperCase();
+ $('stage').setAttribute('aria-label',`姓名擺設預覽：${a[0]}${hollow?'空心':''}字首 ${L}，${b[0]}名字 ${v}`);
+ $('msg').textContent=`妮你好，我想詢問客製姓名擺設。姓名：${v}，字首：${a[0]}（${hollow?'空心':'實心'}），名字：${b[0]}`;
+ [...$('sw').children].forEach((x,i)=>x.setAttribute('aria-pressed',i===pick[side]));
+ const S=$('stage').clientWidth;if(!S)return;const cv=$('knit'),g=cv.getContext('2d'),N=cv.width=cv.height=Math.round(S*Math.min(devicePixelRatio||1,2)),k=N/600,F=486,H=396;
+ // 字首：上緣到下緣剛好 H 高，太寬就縮窄；J 補成有橫槓的樣子
+ const F1='700 400px Montserrat,"Arial Black",sans-serif';g.font=F1;const J=L==='J'&&new Path2D('M-116 -396H92V-322H34V-118C34 -38 -14 0 -78 0C-126 0 -164 -20 -190 -58L-136 -110C-120 -88 -102 -76 -82 -76C-58 -76 -48 -90 -48 -118V-322H-116Z'),m=g.measureText(L),top=m.actualBoundingBoxAscent,bot=m.actualBoundingBoxDescent,wide=m.actualBoundingBoxLeft+m.actualBoundingBoxRight,sy=J?1:H/(top+bot),sx=J?1:Math.min(sy,390/wide),mid=J?-49:(m.actualBoundingBoxRight-m.actualBoundingBoxLeft)/2;
+ const put=q=>{q.setTransform(k*sx,0,0,k*sy,(306-mid*sx)*k,(F-(J?0:bot*sy))*k);q.font=F1;J?q.fill(J):q.fillText(L,0,0)};
+ // 空心：把字以外的地方往內推一圈，跟字重疊的部分就是外框
+ const full=layer(N,put),out=hollow&&layer(N,q=>{q.fillRect(0,0,N,N);q.globalCompositeOperation='destination-out';q.drawImage(full,0,0)}),big=hollow?layer(N,q=>{for(let i=0;i<48;i++){const t=i*Math.PI/24;q.drawImage(out,Math.cos(t)*12.5*k,Math.sin(t)*12.5*k)}for(let i=0;i<12;i++){const t=i*Math.PI/6;q.drawImage(out,Math.cos(t)*6*k,Math.sin(t)*6*k)}q.globalCompositeOperation='destination-in';q.drawImage(full,0,0)}):full;
+ // 名字：連筆字，太長就縮小
+ const F2=n=>`400 ${n}px Pacifico,cursive`;g.font=F2(150);const w=g.measureText(v),nw=w.actualBoundingBoxLeft+w.actualBoundingBoxRight,z=Math.min(1.2,520/nw),ny=F-58-Math.max(0,1-z)*70;
+ const small=layer(N,q=>{q.setTransform(k*z,0,0,k*z,(306-(w.actualBoundingBoxRight-w.actualBoundingBoxLeft)/2*z)*k,ny*k);q.font=F2(150);q.lineWidth=1.2;q.fillText(v,0,0);q.strokeText(v,0,0)});
+ const dye=(c,f)=>layer(N,q=>{q.drawImage(c,0,0);q.globalCompositeOperation='source-atop';f(q)}),flat=(c,t)=>dye(c,q=>{q.fillStyle=t;q.fillRect(0,0,N,N)}),lum=c=>[1,3,5].reduce((n,i,j)=>n+parseInt(c.substr(i,2),16)*[.3,.59,.11][j],0);
+ const face=(c,col)=>dye(c,q=>{const h=q.createLinearGradient(N*.8,N*.15,N*.2,N*.82);h.addColorStop(0,tone(col,lum(col)<60?.1:.06));h.addColorStop(.5,col);h.addColorStop(1,tone(col,-.07));q.fillStyle=h;q.fillRect(0,0,N,N)});
+ // 往後疊：越後面越小、越靠左，像從右前方看過去
+ const back=(q,c,s,x,y)=>q.setTransform(s,0,0,s,x*k*(1-s),y*k*(1-s)),block=(c,col,dep)=>{const d=lum(col)<60?-.5:lum(col)>225?-.24:-.36,dark=flat(c,tone(col,d-.08)),lite=flat(c,tone(col,d)),n=Math.ceil(dep*k*1.3);for(let i=n;i>0;i--){back(g,c,1-dep/620*i/n,-314,300);g.drawImage(i>n*.93?dark:lite,0,0)}g.setTransform(1,0,0,1,0,0);
+  if(lum(col)<60){g.drawImage(flat(c,tone(col,.3)),k*.9,-k*.9)}g.drawImage(face(c,col),0,0)};
+ const blur=(q,c,x,y,n,o)=>{q.save();q.globalAlpha=o;q.shadowColor='#2e1a14';q.shadowBlur=n*k;q.shadowOffsetX=(x+2000)*k;q.shadowOffsetY=y*k;q.drawImage(c,-2000*k,0);q.restore()};
+ g.clearRect(0,0,N,N);
+ // 牆上的影子（只落在桌面以上）和桌面上的影子
+ g.save();g.beginPath();g.rect(0,0,N,468*k);g.clip();blur(g,big,-34,8,22,.2);blur(g,small,-30,10,18,.14);g.restore();
+ g.save();g.beginPath();g.rect(0,468*k,N,N);g.clip();g.setTransform(1,0,0,.05,0,F*k*.95);blur(g,big,-16,9,13,.42);blur(g,big,-5,3,4,.35);g.restore();
+ block(big,a[1],27);
+ // 名字落在字首上的影子
+ const cast=layer(N,q=>{blur(q,small,-15,9,10,.55);q.globalCompositeOperation='destination-in';q.drawImage(big,0,0)});g.drawImage(cast,0,0);
+ block(small,b[1],13)};
 // 針織鑰匙圈預覽：每個字是一條中心線，逐點算出圓管高度和 V 形針目，再打光
 let kind=0,yarn=15,hole=0;
 const OV=(x,y,a,b)=>`M${x+a} ${y}A${a} ${b} 0 1 0 ${x-a} ${y}A${a} ${b} 0 1 0 ${x+a} ${y}`,BO=OV(22,51,22,23);
@@ -390,15 +411,15 @@ const knit=()=>{const w=($('who').value.trim().split(/\s+/)[0]||'').replace(/[^A
  [...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===yarn))};
 const about0=$('about').textContent;
 $('kind').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=+b.dataset.k;for(const x of $('kind').children)x.setAttribute('aria-pressed',x===b);
- $('stage').classList.toggle('key',!!kind);$('holes').hidden=!kind;$('seg').hidden=$('real').hidden=!!kind;$('about').textContent=kind?'把名字織成一串，掛在鑰匙或包包上。可以用英文和數字，中間不空格，價格請用 LINE 問妮。':about0;name3d();boing($(kind?'knit':'nm'))};
+ $('stage').classList.toggle('key',!!kind);$('holes').hidden=!kind;$('seg').hidden=$('real').hidden=$('fills').hidden=!!kind;$('about').textContent=kind?'把名字織成一串，掛在鑰匙或包包上。可以用英文和數字，中間不空格，價格請用 LINE 問妮。':about0;name3d();boing($('knit'))};
 $('hole3').onclick=e=>{const b=e.target.closest('button');if(!b)return;hole=+b.dataset.h;for(const x of $('hole3').children)x.setAttribute('aria-pressed',x===b);knit()};
 const boing=el=>move(el,[{transform:'none'},{transform:'scale(1.06,.9)',offset:.3},{transform:'scale(.97,1.05)',offset:.65},{transform:'none'}],{duration:380});
-$('big1').style.transformOrigin='50% 100%';
-$('who').oninput=()=>{name3d();if(!kind)boing($('nm'))};
-$('sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(kind){yarn=+b.dataset.i;knit();boing($('knit'));return}pick[side]=+b.dataset.i;name3d();boing($(side?'nm':'big1'))};
+$('who').oninput=()=>{name3d();if(!kind)boing($('knit'))};
+$('fill2').onclick=e=>{const b=e.target.closest('button');if(!b)return;hollow=+b.dataset.f;for(const x of $('fill2').children)x.setAttribute('aria-pressed',x===b);name3d();boing($('knit'))};
+$('sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(kind){yarn=+b.dataset.i;knit();boing($('knit'));return}pick[side]=+b.dataset.i;name3d();boing($('knit'))};
 $('seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;side=+b.dataset.s;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);name3d()};
 $('send').addEventListener('click',()=>{const no=()=>toast('請長按上面那段文字複製，再貼給妮');try{navigator.clipboard.writeText($('msg').textContent).then(()=>toast('已複製，到 LINE 貼上就好'),no)}catch(e){no()}});
-name3d();if(document.fonts)document.fonts.ready.then(name3d);
+name3d();if(document.fonts)for(const f of['700 40px Montserrat','400 40px Pacifico'])document.fonts.load(f).then(name3d,()=>{});
 const nameRO=new ResizeObserver(name3d);nameRO.observe($('stage'));
 // 捲到時跳一下
 const hopIO=new IntersectionObserver(l=>{for(const x of l)if(x.isIntersecting){hop(x.target);hopIO.unobserve(x.target)}},{threshold:.6});
