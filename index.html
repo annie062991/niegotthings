@@ -232,7 +232,7 @@ main h2::after{content:"";display:block;width:2.4em;height:.32em;margin-top:.18e
 </div></section>
 <section class="gacha" id="gacha"><div class="w">
 <button class="mach" id="mach" aria-label="轉一顆扭蛋"><span class="globe" id="globe"></span><span class="base"><span class="knob" id="knob"></span><span class="hole" id="hole"></span></span></button>
-<div><h2>不知道選哪個？轉一顆看看</h2><p style="margin-top:12px">25 個商品都在裡面，轉到哪個就看哪個，不滿意再轉一次。</p>
+<div><h2>不知道選哪個？轉一顆看看</h2><p style="margin-top:12px">26 個商品都在裡面，轉到哪個就看哪個，不滿意再轉一次。</p>
 <div class="won" id="won" aria-live="polite"></div><button class="btn" id="spin">轉一顆</button></div></div></section>
 <section class="pair"><div class="w"><div class="t">
 <h2><span style="display:inline-block">福祿一起坐，</span><span style="display:inline-block">新年開工都討喜</span></h2>
@@ -269,7 +269,7 @@ main h2::after{content:"";display:block;width:2.4em;height:.32em;margin-top:.18e
 <script src="products.js"></script>
 <script>
 // 賣貨便直達：商品編號、賣場標題裡的字（頁面會捲到那裡）、按鈕補充
-const MS={"gongxi":[["495344621","恭喜發財小子"]],"fu":[["495344325","福氣小子"]],"lu":[["495343983","祿字小子"]],"mooncake":[["495342733","祝福好運月餅喜餅"]],"pals":[["495342337","聖誕小夥伴"]],"santa":[["495341932","針織聖誕老公公"]],"mrsclaus":[["495341810","針織聖誕老婆婆"]],"reindeer":[["495341652","針織小麋鹿"]],"snowman":[["495341547","針織小雪人"]],"tree":[["495341274","針織聖誕樹 🎄 聖誕擺飾"]],"gingerbread":[["495341080","針織薑餅人"]],"elf":[["495340866","針織聖誕精靈"]],"potted":[["495340748","針織聖誕樹盆栽"]],"shelf":[["495340585","聖誕樹展示架"]],"chimney":[["495340467","聖誕老人倒頭栽收納盒"]],"hohoho":[["495340283","HOHOHO聖誕字母擺飾"]],"pudding":[["495339978","布丁小狗收納盒"]],"brick":[["495339661","小尺寸1x3到3x1","小尺寸"],["495339410","大尺寸3x2到4x4","大尺寸"]],"mario":[["495339300","瑪利歐造型筆筒"]],"letters":[["495339153","A到M 字母小子","A 到 M"],["495338897","N到Z和＆ 字母小子","N 到 Z、＆"]],"name":[["495338104","A到M 客製化英文姓名擺設","A 到 M"],["495337880","N到Z 客製化英文姓名擺設","N 到 Z"]],"chip":[["495337681","籌碼小人"]],"pineapple":[["495336737","比奇堡存錢筒"]],"chameleon":[["495336199","超級變色龍塗鴉躲貓貓派對遊戲"]],"chameleon19":[["495335235","全套19隻"]]};
+const MS={"nametag":[["495744587","織名人物"]],"gongxi":[["495344621","恭喜發財小子"]],"fu":[["495344325","福氣小子"]],"lu":[["495343983","祿字小子"]],"mooncake":[["495342733","祝福好運月餅喜餅"]],"pals":[["495342337","聖誕小夥伴"]],"santa":[["495341932","針織聖誕老公公"]],"mrsclaus":[["495341810","針織聖誕老婆婆"]],"reindeer":[["495341652","針織小麋鹿"]],"snowman":[["495341547","針織小雪人"]],"tree":[["495341274","針織聖誕樹 🎄 聖誕擺飾"]],"gingerbread":[["495341080","針織薑餅人"]],"elf":[["495340866","針織聖誕精靈"]],"potted":[["495340748","針織聖誕樹盆栽"]],"shelf":[["495340585","聖誕樹展示架"]],"chimney":[["495340467","聖誕老人倒頭栽收納盒"]],"hohoho":[["495340283","HOHOHO聖誕字母擺飾"]],"pudding":[["495339978","布丁小狗收納盒"]],"brick":[["495339661","小尺寸1x3到3x1","小尺寸"],["495339410","大尺寸3x2到4x4","大尺寸"]],"mario":[["495339300","瑪利歐造型筆筒"]],"letters":[["495339153","A到M 字母小子","A 到 M"],["495338897","N到Z和＆ 字母小子","N 到 Z、＆"]],"name":[["495338104","A到M 客製化英文姓名擺設","A 到 M"],["495337880","N到Z 客製化英文姓名擺設","N 到 Z"]],"chip":[["495337681","籌碼小人"]],"pineapple":[["495336737","比奇堡存錢筒"]],"chameleon":[["495336199","超級變色龍塗鴉躲貓貓派對遊戲"]],"chameleon19":[["495335235","全套19隻"]]};
 {
 const SHOP='https://shopee.tw/shop/425035406', ITEM='https://shopee.tw/product/425035406/', MYSHIP='https://myship.7-11.com.tw/general/detail/GM2602013202679', LINE='https://lin.ee/NGQhaOc', THREADS='https://www.threads.com/@niegotthings';
 const CATS=[['all','全部'],['cny','新年開運'],['xmas','聖誕系列'],['desk','桌面收納'],['custom','名字客製'],['play','玩樂擺飾']];
@@ -411,7 +411,7 @@ const knit=()=>{const w=($('who').value.trim().split(/\s+/)[0]||'').replace(/[^A
  [...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===yarn))};
 const about0=$('about').textContent;
 $('kind').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=+b.dataset.k;for(const x of $('kind').children)x.setAttribute('aria-pressed',x===b);
- $('stage').classList.toggle('key',!!kind);$('holes').hidden=!kind;$('seg').hidden=$('real').hidden=$('fills').hidden=!!kind;$('about').textContent=kind?'把名字織成一串，掛在鑰匙或包包上。可以用英文和數字，中間不空格，價格請用 LINE 問妮。':about0;name3d();boing($('knit'))};
+ $('stage').classList.toggle('key',!!kind);$('holes').hidden=!kind;$('seg').hidden=$('fills').hidden=!!kind;$('real').href=kind?'#nametag':'#name';$('about').textContent=kind?'把名字織成一串，掛在鑰匙或包包上。可以用英文和數字，中間不空格。6 字內 $50，7–12 字 $80，附一個金屬圈。':about0;name3d();boing($('knit'))};
 $('hole3').onclick=e=>{const b=e.target.closest('button');if(!b)return;hole=+b.dataset.h;for(const x of $('hole3').children)x.setAttribute('aria-pressed',x===b);knit()};
 const boing=el=>move(el,[{transform:'none'},{transform:'scale(1.06,.9)',offset:.3},{transform:'scale(.97,1.05)',offset:.65},{transform:'none'}],{duration:380});
 $('who').oninput=()=>{name3d();if(!kind)boing($('knit'))};
@@ -439,7 +439,7 @@ const show=p=>{
  const pl=p.prices?`<table class="pl">${p.prices.map(([m,v])=>`<tr><td>${v.length>11?'單隻任選（'+v.length+' 種動作）':v.map(esc).join('、')}</td><td>$${m}</td></tr>`).join('')}</table>`:'';
  $('d').innerHTML=`<div><img class="main" id="big" src="img/${p.imgs[0][0]}" alt="${esc(p.name)}"><div class="th">${p.imgs.map((m,i)=>`<button data-i="${m[0]}" aria-pressed="${!i}" aria-label="第 ${i+1} 張照片"><img src="img/${m[0]}" alt="" loading="lazy"></button>`).join('')}</div></div>
  <div><h2 id="dt">${esc(p.name)}</h2><span class="price">${p.lo===p.hi?'$'+p.lo:`$${p.lo} – $${p.hi}`}</span><p>${esc(p.line)}</p>
- <div class="buy"><a class="btn" href="${ITEM+p.id}" target="_blank" rel="noopener">蝦皮購買</a>${MS[p.slug].map(([i,t,n])=>`<a class="btn alt" href="${MYSHIP}#2612251${i}:~:text=${encodeURIComponent(t).replace(/-/g,'%2D')}" target="_blank" rel="noopener">賣貨便購買${n?'<br>'+n:''}</a>`).join('')}</div><p class="hint">想先問問題？<a href="${LINE}" target="_blank" rel="noopener">用 LINE 問妮</a></p><p class="hint">賣貨便會直接停在這個商品，選購前要先登入 uniopen 會員。</p>${pl}${opts}<div class="desc">${esc(p.desc)}</div></div>`;
+ <div class="buy">${p.id?`<a class="btn" href="${ITEM+p.id}" target="_blank" rel="noopener">蝦皮購買</a>`:''}${(MS[p.slug]||[]).map(([i,t,n])=>`<a class="btn alt" href="${MYSHIP}#2612251${i}:~:text=${encodeURIComponent(t).replace(/-/g,'%2D')}" target="_blank" rel="noopener">賣貨便購買${n?'<br>'+n:''}</a>`).join('')}</div><p class="hint">想先問問題？<a href="${LINE}" target="_blank" rel="noopener">用 LINE 問妮</a></p><p class="hint">賣貨便會直接停在這個商品，選購前要先登入 uniopen 會員。</p>${pl}${opts}<div class="desc">${esc(p.desc)}</div></div>`;
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;$('x').focus({preventScroll:true})};
 $('d').onclick=e=>{const b=e.target.closest('.th button');if(!b)return;$('big').src='img/'+b.dataset.i;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)};
 const route=()=>{const p=PRODUCTS.find(p=>'#'+p.slug===location.hash);if(p)show(p);else if(dlg.open)dlg.close()};
